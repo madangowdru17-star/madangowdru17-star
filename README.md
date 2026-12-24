@@ -10,7 +10,7 @@
 <!-- ==================== QUICK PROFILE BADGES ==================== -->
 <p>
   <a href="https://github.com/madangowdru17-star?tab=repositories">
-    <img src="https://img.shields.io/badge/Public%20Repos-57-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Public Repos" />
+    <img src="https://img.shields.io/badge/Public%20Repos-58-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0f172a" alt="Public Repos" />
   </a>
   <a href="https://github.com/madangowdru17-star?tab=followers">
     <img src="https://img.shields.io/badge/Followers-4-a78bfa?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=0f172a" alt="Followers" />
@@ -128,7 +128,7 @@ active_on: "GitHub | Railway | Vercel | Render"
 <tr>
 <td width="50%" valign="top">
 
-### [HEX-PROTOCOL](https://github.com/madangowdru17-star/HEX-PROTOCOL)
+### [hex-license-admin-fastapi](https://github.com/madangowdru17-star/hex-license-admin-fastapi)
 Production-ready **License Admin Panel** featuring JWT authentication with Argon2 password hashing, device binding & bans, IP banning, API request logging, and dual verification endpoints (`/api/v1/verify` & `/api/v2/verify`).
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -139,7 +139,7 @@ Production-ready **License Admin Panel** featuring JWT authentication with Argon
 </td>
 <td width="50%" valign="top">
 
-### [HEX-PROTOCOL-GIT](https://github.com/madangowdru17-star/HEX-PROTOCOL-GIT)
+### [hex-key-system-flask](https://github.com/madangowdru17-star/hex-key-system-flask)
 **HEX Key Management System** with PostgreSQL persistence, configurable per-key device limits (1–10), IP tracking, web admin dashboard, and RESTful API integration.
 
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -152,7 +152,7 @@ Production-ready **License Admin Panel** featuring JWT authentication with Argon
 <tr>
 <td width="50%" valign="top">
 
-### [HEX-HOSTING-LINUX](https://github.com/madangowdru17-star/HEX-HOSTING-LINUX)
+### [hex-linux-hosting-panel](https://github.com/madangowdru17-star/hex-linux-hosting-panel)
 Self-hosted **Linux & Python Web Hosting Panel** built with modular Flask blueprints (auth, dashboard, files, server & admin), `psutil` system monitoring, GitHub repository imports, and dedicated setup/security docs.
 
 <img src="https://img.shields.io/badge/Flask%203.1-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -163,7 +163,7 @@ Self-hosted **Linux & Python Web Hosting Panel** built with modular Flask bluepr
 </td>
 <td width="50%" valign="top">
 
-### [Hexwire](https://github.com/madangowdru17-star/Hexwire)
+### [hexwire-license-api](https://github.com/madangowdru17-star/hexwire-license-api)
 Privacy-focused **License Key API** that stores only **SHA-256 hashes** of license keys and device identifiers, enforces single-device binding, and ships with automated unit tests (`test_app.py`).
 
 <img src="https://img.shields.io/badge/Flask%203.1-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -176,7 +176,7 @@ Privacy-focused **License Key API** that stores only **SHA-256 hashes** of licen
 <tr>
 <td width="50%" valign="top">
 
-### [Mvp](https://github.com/madangowdru17-star/Mvp)
+### [tg-zapupi-payment-bot](https://github.com/madangowdru17-star/tg-zapupi-payment-bot)
 Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed order expiry, ZapUPI order creation & status verification, SQLite persistence, and inline keyboard UX.
 
 <img src="https://img.shields.io/badge/Telethon-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telethon" />
@@ -187,7 +187,7 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 </td>
 <td width="50%" valign="top">
 
-### [HexAIOfficial_bot](https://github.com/madangowdru17-star/HexAIOfficial_bot)
+### [tg-openai-chat-bot](https://github.com/madangowdru17-star/tg-openai-chat-bot)
 **Tumku AI Telegram Bot** — a ChatGPT-style Telegram assistant with conversation memory, typing indicators, OpenAI integration, and a built-in Flask server for 24/7 uptime monitoring.
 
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=probot&logoColor=white" alt="OpenAI" />
@@ -205,12 +205,12 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 
 | Project | Category | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**HEX-PROTOCOL-SERVER**](https://github.com/madangowdru17-star/HEX-PROTOCOL-SERVER) | Backend API | FastAPI • Pydantic • SQLite • Docker | Protocol backend service (v6.0) with CORS & container config (1 star) |
-| [**xitexekey**](https://github.com/madangowdru17-star/xitexekey) | Key Server | Flask 3 • SQLite • Gunicorn • Railway | Scalable key store with admin dashboard & APK verification API |
-| [**hexmusiclive_bot**](https://github.com/madangowdru17-star/hexmusiclive_bot) | Media Bot | Pyrogram • PyTgCalls • yt-dlp • FFmpeg | Live Telegram voice-chat music streaming bot |
-| [**Hex_pythonhosting_bot**](https://github.com/madangowdru17-star/Hex_pythonhosting_bot) | DevOps Bot | python-telegram-bot 21 • aiohttp • Render | Telegram bot interface for hosting Python scripts |
-| [**MESSAGE-DELETE-BOT**](https://github.com/madangowdru17-star/MESSAGE-DELETE-BOT) | Moderation Bot | python-telegram-bot 20.7 • Railway | Telegram chat moderation bot with inline button controls |
-| [**HEX-FF-PLAYERS-INFO**](https://github.com/madangowdru17-star/HEX-FF-PLAYERS-INFO) | Game Info API | Flask • Protobuf • PyCryptodome • Vercel | Player lookup API ([Live Demo](https://hex-ff-players-info.vercel.app)) |
+| [**hex-protocol-api**](https://github.com/madangowdru17-star/hex-protocol-api) | Backend API | FastAPI • Pydantic • SQLite • Docker | Protocol backend service (v6.0) with CORS & container config (1 star) |
+| [**hex-sqlite-key-server**](https://github.com/madangowdru17-star/hex-sqlite-key-server) | Key Server | Flask 3 • SQLite • Gunicorn • Railway | Scalable key store with admin dashboard & APK verification API |
+| [**tg-live-music-bot**](https://github.com/madangowdru17-star/tg-live-music-bot) | Media Bot | Pyrogram • PyTgCalls • yt-dlp • FFmpeg | Live Telegram voice-chat music streaming bot |
+| [**tg-python-hosting-bot**](https://github.com/madangowdru17-star/tg-python-hosting-bot) | DevOps Bot | python-telegram-bot 21 • aiohttp • Render | Telegram bot interface for hosting Python scripts |
+| [**tg-message-delete-bot**](https://github.com/madangowdru17-star/tg-message-delete-bot) | Moderation Bot | python-telegram-bot 20.7 • Railway | Telegram chat moderation bot with inline button controls |
+| [**ff-player-info-api**](https://github.com/madangowdru17-star/ff-player-info-api) | Game Info API | Flask • Protobuf • PyCryptodome • Vercel | Player lookup API ([Live Demo](https://hex-ff-players-info.vercel.app)) |
 
 </details>
 
