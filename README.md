@@ -25,19 +25,19 @@
 
 <!-- ==================== QUICK NAV ==================== -->
 <p>
-  <a href="#-about-me"><strong>About</strong></a> •
-  <a href="#-tech-stack--tools"><strong>Tech Stack</strong></a> •
-  <a href="#-featured-projects"><strong>Featured Projects</strong></a> •
-  <a href="#-github-analytics"><strong>Analytics</strong></a> •
-  <a href="#-engineering-focus"><strong>Focus Areas</strong></a> •
-  <a href="#-connect"><strong>Connect</strong></a>
+  <a href="#about-me"><strong>About</strong></a> •
+  <a href="#tech-stack--tools"><strong>Tech Stack</strong></a> •
+  <a href="#featured-projects"><strong>Featured Projects</strong></a> •
+  <a href="#github-analytics"><strong>Analytics</strong></a> •
+  <a href="#engineering-focus"><strong>Focus Areas</strong></a> •
+  <a href="#connect"><strong>Connect</strong></a>
 </p>
 
 </div>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 👨‍💻 About Me
+## About Me
 
 <table>
 <tr>
@@ -45,10 +45,10 @@
 
 Hey! I'm **Madan** (`@madangowdru17-star`), a backend & automation developer focused on building **fast, deployable systems** from scratch.
 
-- 🔐 Designing **license & authentication servers** with JWT, Argon2, SHA-256 hashing, device binding, IP bans & audit logs
-- 🤖 Building **Telegram bots** for AI chat, live music streaming, automated UPI payments, QR generation & self-hosting
-- 🖥️ Creating **web hosting dashboards** & modular **Flask / FastAPI** REST APIs backed by PostgreSQL & SQLite
-- 🚀 Shipping containerized apps on **Docker, Railway, Vercel & Render**
+- **Auth & Licensing:** Designing license and authentication servers with JWT, Argon2, SHA-256 hashing, device binding, IP bans, and audit logs
+- **Telegram Automation:** Building bots for AI chat, live music streaming, automated UPI payments, QR generation, and self-hosting
+- **Web & APIs:** Creating hosting dashboards and modular **Flask / FastAPI** REST APIs backed by PostgreSQL and SQLite
+- **Cloud Deployment:** Shipping containerized apps on **Docker, Railway, Vercel, and Render**
 
 </td>
 <td width="44%" valign="top">
@@ -63,7 +63,7 @@ core:
   - "Telegram Bot Automation"
   - "Cloud Deployment & DevOps"
 primary:   "Python (66.7%)"
-active_on: "GitHub • Railway • Vercel • Render"
+active_on: "GitHub | Railway | Vercel | Render"
 ```
 
 </td>
@@ -72,7 +72,7 @@ active_on: "GitHub • Railway • Vercel • Render"
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## ⚡ Tech Stack & Tools
+## Tech Stack & Tools
 
 <div align="center">
 
@@ -122,13 +122,13 @@ active_on: "GitHub • Railway • Vercel • Render"
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured Projects
+## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🔐 [HEX-PROTOCOL](https://github.com/madangowdru17-star/HEX-PROTOCOL)
+### [HEX-PROTOCOL](https://github.com/madangowdru17-star/HEX-PROTOCOL)
 Production-ready **License Admin Panel** featuring JWT authentication with Argon2 password hashing, device binding & bans, IP banning, API request logging, and dual verification endpoints (`/api/v1/verify` & `/api/v2/verify`).
 
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
@@ -139,7 +139,7 @@ Production-ready **License Admin Panel** featuring JWT authentication with Argon
 </td>
 <td width="50%" valign="top">
 
-### 🗝️ [HEX-PROTOCOL-GIT](https://github.com/madangowdru17-star/HEX-PROTOCOL-GIT)
+### [HEX-PROTOCOL-GIT](https://github.com/madangowdru17-star/HEX-PROTOCOL-GIT)
 **HEX Key Management System** with PostgreSQL persistence, configurable per-key device limits (1–10), IP tracking, web admin dashboard, and RESTful API integration.
 
 <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -152,7 +152,7 @@ Production-ready **License Admin Panel** featuring JWT authentication with Argon
 <tr>
 <td width="50%" valign="top">
 
-### 🖥️ [HEX-HOSTING-LINUX](https://github.com/madangowdru17-star/HEX-HOSTING-LINUX)
+### [HEX-HOSTING-LINUX](https://github.com/madangowdru17-star/HEX-HOSTING-LINUX)
 Self-hosted **Linux & Python Web Hosting Panel** built with modular Flask blueprints (auth, dashboard, files, server & admin), `psutil` system monitoring, GitHub repository imports, and dedicated setup/security docs.
 
 <img src="https://img.shields.io/badge/Flask%203.1-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -163,7 +163,7 @@ Self-hosted **Linux & Python Web Hosting Panel** built with modular Flask bluepr
 </td>
 <td width="50%" valign="top">
 
-### 🛡️ [Hexwire](https://github.com/madangowdru17-star/Hexwire)
+### [Hexwire](https://github.com/madangowdru17-star/Hexwire)
 Privacy-focused **License Key API** that stores only **SHA-256 hashes** of license keys and device identifiers, enforces single-device binding, and ships with automated unit tests (`test_app.py`).
 
 <img src="https://img.shields.io/badge/Flask%203.1-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
@@ -176,7 +176,7 @@ Privacy-focused **License Key API** that stores only **SHA-256 hashes** of licen
 <tr>
 <td width="50%" valign="top">
 
-### 💳 [Mvp](https://github.com/madangowdru17-star/Mvp)
+### [Mvp](https://github.com/madangowdru17-star/Mvp)
 Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed order expiry, ZapUPI order creation & status verification, SQLite persistence, and inline keyboard UX.
 
 <img src="https://img.shields.io/badge/Telethon-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telethon" />
@@ -187,7 +187,7 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 </td>
 <td width="50%" valign="top">
 
-### 🤖 [HexAIOfficial_bot](https://github.com/madangowdru17-star/HexAIOfficial_bot)
+### [HexAIOfficial_bot](https://github.com/madangowdru17-star/HexAIOfficial_bot)
 **Tumku AI Telegram Bot** — a ChatGPT-style Telegram assistant with conversation memory, typing indicators, OpenAI integration, and a built-in Flask server for 24/7 uptime monitoring.
 
 <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=probot&logoColor=white" alt="OpenAI" />
@@ -200,12 +200,12 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 </table>
 
 <details>
-<summary><strong>📂 View More Curated Public Projects (12 Total)</strong></summary>
+<summary><strong>View More Curated Public Projects (12 Total)</strong></summary>
 <br />
 
 | Project | Category | Stack | Highlights |
 | :--- | :--- | :--- | :--- |
-| [**HEX-PROTOCOL-SERVER**](https://github.com/madangowdru17-star/HEX-PROTOCOL-SERVER) | Backend API | FastAPI • Pydantic • SQLite • Docker | Protocol backend service (v6.0) with CORS & container config ⭐ 1 |
+| [**HEX-PROTOCOL-SERVER**](https://github.com/madangowdru17-star/HEX-PROTOCOL-SERVER) | Backend API | FastAPI • Pydantic • SQLite • Docker | Protocol backend service (v6.0) with CORS & container config (1 star) |
 | [**xitexekey**](https://github.com/madangowdru17-star/xitexekey) | Key Server | Flask 3 • SQLite • Gunicorn • Railway | Scalable key store with admin dashboard & APK verification API |
 | [**hexmusiclive_bot**](https://github.com/madangowdru17-star/hexmusiclive_bot) | Media Bot | Pyrogram • PyTgCalls • yt-dlp • FFmpeg | Live Telegram voice-chat music streaming bot |
 | [**Hex_pythonhosting_bot**](https://github.com/madangowdru17-star/Hex_pythonhosting_bot) | DevOps Bot | python-telegram-bot 21 • aiohttp • Render | Telegram bot interface for hosting Python scripts |
@@ -216,7 +216,7 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -232,27 +232,27 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🧭 Engineering Focus
+## Engineering Focus
 
 <table>
 <tr>
 <td width="25%" align="center" valign="top">
-<h3>🔐</h3>
+<sub><code>01</code></sub><br /><br />
 <strong>Auth &amp; Licensing</strong><br />
 <sub>JWT, Argon2, SHA-256 key hashing, device binding &amp; IP controls</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<h3>🤖</h3>
+<sub><code>02</code></sub><br /><br />
 <strong>Telegram Systems</strong><br />
 <sub>AI assistants, media streaming, moderation &amp; UPI QR flows</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<h3>☁️</h3>
+<sub><code>03</code></sub><br /><br />
 <strong>Cloud &amp; Hosting</strong><br />
 <sub>Dockerized Python services on Railway, Vercel &amp; Render</sub>
 </td>
 <td width="25%" align="center" valign="top">
-<h3>⚙️</h3>
+<sub><code>04</code></sub><br /><br />
 <strong>REST &amp; Protobuf APIs</strong><br />
 <sub>FastAPI, Flask blueprints, SQLAlchemy &amp; binary protocols</sub>
 </td>
@@ -261,7 +261,7 @@ Automated **UPI Payment & QR Telegram Bot** with dynamic QR generation, timed or
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🤝 Connect
+## Connect
 
 <div align="center">
 

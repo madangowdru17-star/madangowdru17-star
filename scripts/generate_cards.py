@@ -230,11 +230,11 @@ def render_hero_banner() -> str:
     <rect x="0" y="0" width="900" height="3" fill="url(#accentGrad)"/>
 
     <!-- Left side: status badge -->
-    <rect x="44" y="34" width="218" height="28" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <rect x="44" y="34" width="262" height="28" rx="14" fill="#111c33" stroke="#38bdf8" stroke-opacity="0.35"/>
     <circle cx="62" cy="48" r="4.5" fill="#34d399">
       <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="76" y="52.5" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.6">ONLINE // @MADANGOWDRU17-STAR</text>
+    <text x="76" y="52.5" class="mono" font-size="11.5" font-weight="600" fill="#cbd5e1" letter-spacing="0.5">ONLINE // @MADANGOWDRU17-STAR</text>
 
     <!-- Main display name -->
     <text x="44" y="122" class="sans" font-size="56" font-weight="800" fill="#f8fafc" letter-spacing="-1">Hi, I'm <tspan fill="url(#accentGrad)">Madan</tspan></text>
@@ -313,7 +313,7 @@ def render_stats_card(m: dict) -> str:
         (
             24, 184, "#fb7185",
             "M13 2L3 14h7l-1 8 10-12h-7l1-8z",
-            f"{m['longest_streak']} days", f"Longest Streak • {m['active_days']} active",
+            f"{m['longest_streak']} days", f"Streak • {m['active_days']} active days",
         ),
         (
             226, 184, "#22d3ee",
@@ -551,8 +551,8 @@ def render_activity_graph(m: dict) -> str:
   <rect x="28" y="1" width="220" height="2.5" rx="1.25" fill="url(#actLine)"/>
 
   <!-- Header -->
-  <text x="28" y="33" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">Contribution Heatmap &amp; Monthly Momentum</text>
-  <text x="358" y="33" class="mono" font-size="11" fill="#34d399">{m['total_contribs']:,} contributions in the last year</text>
+  <text x="28" y="33" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">Contribution Activity</text>
+  <text x="206" y="33" class="mono" font-size="11" fill="#34d399">{m['total_contribs']:,} contributions in the last year</text>
   <text x="778" y="32" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">Less</text>
   {''.join(legend_rects)}
   <text x="866" y="32" class="mono" font-size="9.5" fill="#64748b">More</text>
