@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="106" viewBox="0 0 900 106" fill="none" role="img" aria-label="Footer wave">
+  <defs>
+    <linearGradient id="wave1" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#a78bfa" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.25"/>
+    </linearGradient>
+    <clipPath id="footClip">
+      <rect x="0" y="0" width="900" height="106" rx="16"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <g clip-path="url(#footClip)">
+    <rect width="900" height="106" fill="#0d1424"/>
+    <path d="M0 44 C180 12 360 76 540 44 C720 12 810 60 900 36 L900 106 L0 106 Z" fill="url(#wave1)"/>
+    <path d="M0 62 C220 92 420 26 660 58 C780 74 845 50 900 58 L900 106 L0 106 Z" fill="url(#wave2)"/>
+    <text x="450" y="54" text-anchor="middle" class="sans" font-size="15" font-weight="600" fill="#f1f5f9">Thanks for stopping by — let's build something reliable.</text>
+    <text x="450" y="76" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">github.com/madangowdru17-star  •  Crafted with Python &amp; Custom SVGs</text>
+  </g>
+</svg>

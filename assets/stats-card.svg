@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="245" viewBox="0 0 440 245" fill="none" role="img" aria-label="GitHub Analytics for madangowdru17-star">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="440" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1424"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="topLine" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="438" height="243" rx="16" fill="url(#cardBg)" stroke="#243047" stroke-width="1.3"/>
+  <rect x="24" y="1" width="120" height="2.5" rx="1.25" fill="url(#topLine)"/>
+
+  <!-- Header -->
+  <g transform="translate(24, 21)">
+    <rect width="26" height="26" rx="8" fill="#172542" stroke="#38bdf8" stroke-opacity="0.35"/>
+    <path d="M8 17v-4m5 4V9m5 8v-6" stroke="#38bdf8" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="58" y="34" class="sans" font-size="15.5" font-weight="700" fill="#f8fafc">GitHub Analytics</text>
+  <text x="58" y="47" class="mono" font-size="10" fill="#64748b">@madangowdru17-star</text>
+  <text x="416" y="39" text-anchor="end" class="mono" font-size="9.5" fill="#64748b">Dec 24, 2026</text>
+  <line x1="24" y1="56" x2="416" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+  
+    <g transform="translate(24, 68)">
+      <rect width="190" height="46" rx="10" fill="#131c31" stroke="#24324b" stroke-width="1"/>
+      <rect x="0" y="9" width="3" height="28" rx="1.5" fill="#38bdf8"/>
+      <g transform="translate(13, 13) scale(0.83)">
+        <path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8 5.8 21.3l2.4-7.4L2 9.4h7.6z" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="41" y="21.5" class="sans" font-size="16" font-weight="700" fill="#f8fafc">735</text>
+      <text x="41" y="37" class="sans" font-size="10.2" fill="#94a3b8">Contributions (1Y)</text>
+    </g>
+    <g transform="translate(226, 68)">
+      <rect width="190" height="46" rx="10" fill="#131c31" stroke="#24324b" stroke-width="1"/>
+      <rect x="0" y="9" width="3" height="28" rx="1.5" fill="#a78bfa"/>
+      <g transform="translate(13, 13) scale(0.83)">
+        <path d="M12 3a4 4 0 0 1 3.87 3H21v2h-5.13a4 4 0 0 1-7.74 0H3V6h5.13A4 4 0 0 1 12 3zm0 2a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM5 16h14v2H5v-2z" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="41" y="21.5" class="sans" font-size="16" font-weight="700" fill="#f8fafc">679</text>
+      <text x="41" y="37" class="sans" font-size="10.2" fill="#94a3b8">Public Commits</text>
+    </g>
+    <g transform="translate(24, 126)">
+      <rect width="190" height="46" rx="10" fill="#131c31" stroke="#24324b" stroke-width="1"/>
+      <rect x="0" y="9" width="3" height="28" rx="1.5" fill="#34d399"/>
+      <g transform="translate(13, 13) scale(0.83)">
+        <path d="M4 4a2 2 0 0 1 2-2h9l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4zm9 0v4h4M8 13h8M8 17h5" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="41" y="21.5" class="sans" font-size="16" font-weight="700" fill="#f8fafc">57</text>
+      <text x="41" y="37" class="sans" font-size="10.2" fill="#94a3b8">Public Repos • 1 fork</text>
+    </g>
+    <g transform="translate(226, 126)">
+      <rect width="190" height="46" rx="10" fill="#131c31" stroke="#24324b" stroke-width="1"/>
+      <rect x="0" y="9" width="3" height="28" rx="1.5" fill="#fbbf24"/>
+      <g transform="translate(13, 13) scale(0.83)">
+        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2z" fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="41" y="21.5" class="sans" font-size="16" font-weight="700" fill="#f8fafc">7</text>
+      <text x="41" y="37" class="sans" font-size="10.2" fill="#94a3b8">Stars • 4 followers</text>
+    </g>
+    <g transform="translate(24, 184)">
+      <rect width="190" height="46" rx="10" fill="#131c31" stroke="#24324b" stroke-width="1"/>
+      <rect x="0" y="9" width="3" height="28" rx="1.5" fill="#fb7185"/>
+      <g transform="translate(13, 13) scale(0.83)">
+        <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" fill="none" stroke="#fb7185" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="41" y="21.5" class="sans" font-size="16" font-weight="700" fill="#f8fafc">9 days</text>
+      <text x="41" y="37" class="sans" font-size="10.2" fill="#94a3b8">Longest Streak • 87 active</text>
+    </g>
+    <g transform="translate(226, 184)">
+      <rect width="190" height="46" rx="10" fill="#131c31" stroke="#24324b" stroke-width="1"/>
+      <rect x="0" y="9" width="3" height="28" rx="1.5" fill="#22d3ee"/>
+      <g transform="translate(13, 13) scale(0.83)">
+        <path d="M3 17l6-6 4 4 8-8M14 7h7v7" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="41" y="21.5" class="sans" font-size="16" font-weight="700" fill="#f8fafc">48</text>
+      <text x="41" y="37" class="sans" font-size="10.2" fill="#94a3b8">Peak Day (Jun 23)</text>
+    </g>
+</svg>
